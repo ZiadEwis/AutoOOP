@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AutoOOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|e:\\autooop\\autooop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|solutionrelative:autooop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|e:\\autooop\\autooop\\services\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|solutionrelative:autooop\\services\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|e:\\autooop\\autooop\\autooop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|solutionrelative:autooop\\autooop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|e:\\autooop\\autooop\\models\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|solutionrelative:autooop\\models\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|e:\\autooop\\autooop\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|solutionrelative:autooop\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|e:\\autooop\\autooop\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|solutionrelative:autooop\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|e:\\autooop\\autooop\\interfaces\\ivehicleactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3EFAB4A-86F3-543A-3F5E-283C59B79FEF}|AutoOOP\\AutoOOP.csproj|solutionrelative:autooop\\interfaces\\ivehicleactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "E:\\AutoOOP\\AutoOOP\\Services\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "AutoOOP\\Services\\InventoryManager.cs",
+              "ToolTip": "E:\\AutoOOP\\AutoOOP\\Services\\InventoryManager.cs",
+              "RelativeToolTip": "AutoOOP\\Services\\InventoryManager.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:59:35.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AutoOOP",
+              "DocumentMoniker": "E:\\AutoOOP\\AutoOOP\\AutoOOP.csproj",
+              "RelativeDocumentMoniker": "AutoOOP\\AutoOOP.csproj",
+              "ToolTip": "E:\\AutoOOP\\AutoOOP\\AutoOOP.csproj",
+              "RelativeToolTip": "AutoOOP\\AutoOOP.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-12T18:58:38.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Truck.cs",
+              "DocumentMoniker": "E:\\AutoOOP\\AutoOOP\\Models\\Truck.cs",
+              "RelativeDocumentMoniker": "AutoOOP\\Models\\Truck.cs",
+              "ToolTip": "E:\\AutoOOP\\AutoOOP\\Models\\Truck.cs",
+              "RelativeToolTip": "AutoOOP\\Models\\Truck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:54:54.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Car.cs",
+              "DocumentMoniker": "E:\\AutoOOP\\AutoOOP\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "AutoOOP\\Models\\Car.cs",
+              "ToolTip": "E:\\AutoOOP\\AutoOOP\\Models\\Car.cs",
+              "RelativeToolTip": "AutoOOP\\Models\\Car.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:51:12.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IVehicleActions.cs",
+              "DocumentMoniker": "E:\\AutoOOP\\AutoOOP\\Interfaces\\IVehicleActions.cs",
+              "RelativeDocumentMoniker": "AutoOOP\\Interfaces\\IVehicleActions.cs",
+              "ToolTip": "E:\\AutoOOP\\AutoOOP\\Interfaces\\IVehicleActions.cs",
+              "RelativeToolTip": "AutoOOP\\Interfaces\\IVehicleActions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:22:56.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "E:\\AutoOOP\\AutoOOP\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "AutoOOP\\Models\\Vehicle.cs",
+              "ToolTip": "E:\\AutoOOP\\AutoOOP\\Models\\Vehicle.cs",
+              "RelativeToolTip": "AutoOOP\\Models\\Vehicle.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwCMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T18:20:45.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\AutoOOP\\AutoOOP\\Program.cs",
+              "RelativeDocumentMoniker": "AutoOOP\\Program.cs",
+              "ToolTip": "E:\\AutoOOP\\AutoOOP\\Program.cs",
+              "RelativeToolTip": "AutoOOP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T02:17:11.934Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

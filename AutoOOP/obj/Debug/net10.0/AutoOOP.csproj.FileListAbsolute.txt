@@ -1,0 +1,14 @@
+E:\AutoOOP\AutoOOP\bin\Debug\net10.0\AutoOOP.exe
+E:\AutoOOP\AutoOOP\bin\Debug\net10.0\AutoOOP.deps.json
+E:\AutoOOP\AutoOOP\bin\Debug\net10.0\AutoOOP.runtimeconfig.json
+E:\AutoOOP\AutoOOP\bin\Debug\net10.0\AutoOOP.dll
+E:\AutoOOP\AutoOOP\bin\Debug\net10.0\AutoOOP.pdb
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\AutoOOP.GeneratedMSBuildEditorConfig.editorconfig
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\AutoOOP.AssemblyInfoInputs.cache
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\AutoOOP.AssemblyInfo.cs
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\AutoOOP.csproj.CoreCompileInputs.cache
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\AutoOOP.dll
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\refint\AutoOOP.dll
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\AutoOOP.pdb
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\AutoOOP.genruntimeconfig.cache
+E:\AutoOOP\AutoOOP\obj\Debug\net10.0\ref\AutoOOP.dll
