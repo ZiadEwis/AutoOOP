@@ -2,15 +2,19 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Text.Json.Serialization;
 
 namespace AutoOOP.Models
 {
+    [JsonPolymorphic(TypeDiscriminatorPropertyName = "$Type")]
+    [JsonDerivedType(typeof(Car), "Car")]
+    [JsonDerivedType(typeof(Truck), "Truck")]
     public abstract class Vehicle : IVehicleActions
     {
-        public string Id { get; set; }
-        public string Brand { get; set; }
-        public string Model { get; set; }
-        public int Year { get; set; }
+        public string Id { get; }
+        public string Brand { get; }
+        public string Model { get; }
+        public int Year { get; }
         protected bool IsEngineOn { get; set; }
 
         protected Vehicle(string id, string brand, string model, int year)
@@ -34,7 +38,7 @@ namespace AutoOOP.Models
             if (IsEngineOn)
                 Console.WriteLine($"{Brand} {Model} is driving.");
             else
-                Console.WriteLine("Start the engine first!");
+                Console.WriteLine($"Start the {Brand} {Model} engine first!");
         }
     }
 }

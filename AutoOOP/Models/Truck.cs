@@ -6,7 +6,7 @@ namespace AutoOOP.Models
 {
     public class Truck : Vehicle
     {
-        public double CargoCapacity { get; set; }
+        public double CargoCapacity { get; }
 
         public Truck(string Id, string Brand, string Model, int Year, double Capacity)
             : base(Id, Brand, Model, Year)

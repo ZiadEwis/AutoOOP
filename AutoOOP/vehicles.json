@@ -1,0 +1,34 @@
+[
+  {
+    "$Type": "Car",
+    "DoorCount": 4,
+    "Id": "C1",
+    "Brand": "Toyota",
+    "Model": "Corolla",
+    "Year": 2021
+  },
+  {
+    "$Type": "Truck",
+    "CargoCapacity": 2500.5,
+    "Id": "T1",
+    "Brand": "Ford",
+    "Model": "F-150",
+    "Year": 2020
+  },
+  {
+    "$Type": "Car",
+    "DoorCount": 4,
+    "Id": "C2",
+    "Brand": "Honda",
+    "Model": "Civic",
+    "Year": 2022
+  },
+  {
+    "$Type": "Truck",
+    "CargoCapacity": 15000,
+    "Id": "T2",
+    "Brand": "Volvo",
+    "Model": "VNL",
+    "Year": 2019
+  }
+]

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\AutoOOP\\AutoOOP\\AutoOOP.csproj",
+      "projectUniqueName": "E:\\.NET\\Projects\\AutoOOP\\AutoOOP\\AutoOOP.csproj",
       "projectName": "AutoOOP",
-      "projectPath": "E:\\AutoOOP\\AutoOOP\\AutoOOP.csproj",
+      "projectPath": "E:\\.NET\\Projects\\AutoOOP\\AutoOOP\\AutoOOP.csproj",
       "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
-      "outputPath": "E:\\AutoOOP\\AutoOOP\\obj\\",
+      "outputPath": "E:\\.NET\\Projects\\AutoOOP\\AutoOOP\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoOOP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+580e4f740fa68439857c618c82c51962bcb10f1b")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoOOP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoOOP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

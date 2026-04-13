@@ -6,7 +6,7 @@ namespace AutoOOP.Models
 {
     public class Car : Vehicle
     {
-        public int DoorCount { get; set; }
+        public int DoorCount { get; }
 
         public Car(string id, string brand, string model, int year, int doorCount)
             : base(id, brand, model, year)
